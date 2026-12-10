@@ -5,6 +5,20 @@ from .margin import MarginView
 from .recognize import recognize_line, line_confidence
 from .queue import BatchQueue, Segment
 from .pipeline import run_batch, run_standalone
+from .split import (
+    BillView,
+    ClaimError,
+    HeadlessSplitAdapter,
+    LockRecord,
+    SplitApp,
+    SplitSession,
+    VerificationReport,
+    build_bill_view,
+    build_complex_bills,
+    build_priced_ticket,
+    build_short_ticket,
+    verify_ticket,
+)
 
 __all__ = [
     "Glyph",
@@ -20,4 +34,16 @@ __all__ = [
     "Segment",
     "run_batch",
     "run_standalone",
+    "BillView",
+    "ClaimError",
+    "HeadlessSplitAdapter",
+    "LockRecord",
+    "SplitApp",
+    "SplitSession",
+    "VerificationReport",
+    "build_bill_view",
+    "build_complex_bills",
+    "build_priced_ticket",
+    "build_short_ticket",
+    "verify_ticket",
 ]
